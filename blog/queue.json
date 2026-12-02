@@ -1,20 +1,21 @@
 {
   "site": "https://iskra-rv.ru",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "awaiting": [],
   "scheduled": [
     {
       "slug": "finansy-na-6-mesyacev-soprovozhdenie",
       "title": "Финансы на 6 месяцев: сопровождение денежной ситуации или разовый разбор",
       "date": "2026-12-08"
-    },
-    {
-      "slug": "otmalivanie-roda-obuchenie",
-      "title": "Отмаливание рода: как проходит обучение и что в программе",
-      "date": "2026-12-01"
     }
   ],
   "published": [
+    {
+      "slug": "otmalivanie-roda-obuchenie",
+      "title": "Отмаливание рода: как проходит обучение и что в программе",
+      "url": "https://iskra-rv.ru/blog/otmalivanie-roda-obuchenie/",
+      "date": "2026-12-01"
+    },
     {
       "slug": "obshchiy-kurs-magii-i-lichnoe-obuchenie",
       "title": "Общий курс магии или личное обучение: что выбрать",
