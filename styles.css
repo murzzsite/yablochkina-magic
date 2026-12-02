@@ -458,3 +458,6 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 700; color: var(--ink);
 }
 .reviews__lead { max-width: 640px; margin: 0 auto 28px; text-align: center; font-size: 17px; line-height: 1.6; color: var(--ink-soft); }
 .reviews__cta { text-align: center; }
+.form-section__inner > * { min-width: 0; }
+.form input, .form select, .form textarea { min-width: 0; max-width: 100%; width: 100%; box-sizing: border-box; }
+.contact-card__value { overflow-wrap: anywhere; }
