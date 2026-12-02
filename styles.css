@@ -434,7 +434,7 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 700; color: var(--ink);
 
 @media (max-width: 900px) {
   .hero__inner { grid-template-columns: 1fr; }
-  .hero__card { order: -1; }
+  .hero__card { order: 0; }
   .form-section__inner { grid-template-columns: 1fr; }
   .adv-grid, .services__grid, .reviews__grid { grid-template-columns: 1fr 1fr; }
   .price__row { grid-template-columns: 1fr; gap: 4px; }
