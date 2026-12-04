@@ -488,3 +488,12 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 700; color: var(--ink);
   .works__grid { grid-template-columns: repeat(2, 1fr); }
   .hero__photo { aspect-ratio: 1 / 1; }
 }
+
+/* 320px: header fits, long buttons wrap (04.12) */
+@media (max-width: 360px) {
+  .header__inner { gap: 10px; }
+  .header__actions { gap: 10px; }
+  .header__actions .btn { padding: 10px 14px; font-size: 14px; }
+  .header .logo { flex-shrink: 1; min-width: 0; }
+  .btn--lg { white-space: normal; max-width: 100%; text-align: center; padding: 14px 20px; }
+}
