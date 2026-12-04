@@ -1,0 +1,65 @@
+/* Пакет роста: посты, сторис, директ, план, подарок (04.12) */
+.post { position: relative; }
+.post__meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.post__meta .tag { margin-bottom: 0; }
+.post__where { font-size: 13px; color: var(--ink-soft); }
+.post__text { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15.5px; line-height: 1.6; background: var(--bg-alt); border-radius: 12px; padding: 16px 18px; }
+.post__photo { font-size: 14px; color: var(--ink-soft); margin-top: 10px; }
+.post__photo b { color: var(--ink); }
+.copy-btn { margin-top: 12px; font: 600 14px/1 var(--font-body); padding: 11px 16px; min-height: 44px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--accent); cursor: pointer; }
+.copy-btn:hover { border-color: var(--accent); }
+.copy-btn.is-done { background: var(--accent); color: #fff; border-color: var(--accent); }
+.frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 8px; }
+.frame { background: var(--bg-alt); border-radius: 14px; padding: 14px 16px; font-size: 15px; overflow-wrap: anywhere; }
+.frame__n { display: block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.frame__show { display: block; font-size: 13.5px; color: var(--ink-soft); margin-top: 8px; }
+.frame__sticker { display: inline-block; margin-top: 8px; font-size: 12.5px; font-weight: 600; color: var(--accent-dark); background: #fff; border: 1px dashed var(--gold); border-radius: 999px; padding: 4px 10px; }
+.day { display: grid; grid-template-columns: 74px 1fr; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--border); }
+.day:last-child { border-bottom: none; }
+.day__n { font-family: var(--font-head); font-size: 24px; font-weight: 700; color: var(--accent); line-height: 1.1; }
+.day__n small { display: block; font-family: var(--font-body); font-size: 12px; font-weight: 600; color: var(--ink-soft); letter-spacing: .04em; text-transform: uppercase; }
+.day h3 { font-size: 19px; margin-bottom: 8px; }
+.day ul { margin: 6px 0 0 18px; }
+.day li { margin-bottom: 6px; }
+.day li::marker { color: var(--gold); }
+.day a, .doc-section p a, .card a:not(.btn) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 10px; }
+.kpi div { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+.kpi b { display: block; font-family: var(--font-head); font-size: 22px; color: var(--accent); }
+.kpi span { font-size: 14px; color: var(--ink-soft); }
+.hub-grid--4 { grid-template-columns: repeat(3, 1fr); }
+.hub-card__soon { font-size: 14px; color: var(--ink-soft); margin: -10px 0 18px; }
+.hub-card__soon li { margin: 0 0 6px 18px; }
+
+/* Подарок «Шепотки» */
+.gift-hero { padding: 56px 0 40px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.gift-hero h1 { font-size: clamp(32px, 5vw, 54px); line-height: 1.08; margin: 14px 0 18px; }
+.gift-hero__lead { font-size: 18px; color: var(--ink-soft); margin-bottom: 26px; max-width: 560px; }
+.gift-hero__cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.gift-hero__img { position: relative; }
+.gift-hero__img img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+.gift-hero__badge { position: absolute; left: 16px; bottom: 16px; right: 16px; background: rgba(255,255,255,.94); border-radius: 14px; padding: 14px 16px; font-size: 14.5px; }
+.gift-hero__badge b { display: block; font-family: var(--font-head); font-size: 19px; color: var(--accent); }
+.gift-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.gift-steps .card { margin-bottom: 0; }
+.gift-rules { margin: 0; padding: 0; list-style: none; }
+.gift-rules li { padding: 12px 0 12px 30px; border-bottom: 1px solid var(--border); position: relative; }
+.gift-rules li::before { content: "✦"; position: absolute; left: 4px; top: 12px; color: var(--gold); }
+.gift-rules li:last-child { border-bottom: none; }
+.gift-photos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 8px; }
+.gift-photos img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; border: 1px solid var(--border); }
+.gift-form { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.gift-form > * { min-width: 0; }
+.ok-msg { display: none; background: #eef7ee; border: 1px solid #b9dcb9; color: #245c2a; border-radius: 12px; padding: 14px 16px; font-size: 15px; }
+.ok-msg.is-on { display: block; }
+
+@media (max-width: 860px) {
+  .gift-hero, .gift-form { grid-template-columns: 1fr; gap: 28px; }
+  .gift-steps, .kpi, .hub-grid--4 { grid-template-columns: 1fr; }
+  .gift-photos { grid-template-columns: repeat(2, 1fr); }
+  .day { grid-template-columns: 1fr; gap: 6px; }
+  .day__n small { display: inline; margin-left: 8px; }
+  .gift-hero { padding-top: 32px; }
+  .gift-hero__cta .btn { width: 100%; }
+}
+@media print { .copy-btn { display: none; } }

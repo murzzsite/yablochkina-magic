@@ -22,7 +22,8 @@
   "cadenceDays": 7,
   "homeLatest": 3,
   "staticPages": [
-    "/"
+    "/",
+    "/podarok.html"
   ],
   "indexNowKey": "22fe79244c9666db5c194f877a838fe1",
   "previewSecret": "3209a1d5597b4b46",
