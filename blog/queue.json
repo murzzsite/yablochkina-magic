@@ -1,13 +1,8 @@
 {
   "site": "https://iskra-rv.ru",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "finansy-na-6-mesyacev-soprovozhdenie",
-      "title": "Финансы на 6 месяцев: сопровождение денежной ситуации или разовый разбор",
-      "date": "2026-12-08"
-    },
     {
       "slug": "kursy-cyganskaya-sobornaya-pogostnaya-magiya",
       "title": "Новые курсы: цыганская магия, соборное колдовство, погостное ремесло и другие",
@@ -25,6 +20,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "finansy-na-6-mesyacev-soprovozhdenie",
+      "title": "Финансы на 6 месяцев: сопровождение денежной ситуации или разовый разбор",
+      "url": "https://iskra-rv.ru/blog/finansy-na-6-mesyacev-soprovozhdenie/",
+      "date": "2026-12-08"
+    },
     {
       "slug": "otmalivanie-roda-obuchenie",
       "title": "Отмаливание рода: как проходит обучение и что в программе",
