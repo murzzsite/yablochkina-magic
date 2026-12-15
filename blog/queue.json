@@ -1,13 +1,8 @@
 {
   "site": "https://iskra-rv.ru",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "kursy-cyganskaya-sobornaya-pogostnaya-magiya",
-      "title": "Новые курсы: цыганская магия, соборное колдовство, погостное ремесло и другие",
-      "date": "2026-12-15"
-    },
     {
       "slug": "svechi-na-zakaz-i-braslety",
       "title": "Свеча на заказ и браслет из камней: как заказать и сколько стоит",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "kursy-cyganskaya-sobornaya-pogostnaya-magiya",
+      "title": "Новые курсы: цыганская магия, соборное колдовство, погостное ремесло и другие",
+      "url": "https://iskra-rv.ru/blog/kursy-cyganskaya-sobornaya-pogostnaya-magiya/",
+      "date": "2026-12-15"
+    },
     {
       "slug": "finansy-na-6-mesyacev-soprovozhdenie",
       "title": "Финансы на 6 месяцев: сопровождение денежной ситуации или разовый разбор",
