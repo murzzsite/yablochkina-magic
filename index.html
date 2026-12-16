@@ -446,7 +446,7 @@
           <textarea name="comment" rows="3" placeholder="Опишите, что беспокоит"></textarea>
         </label>
         <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
-        <p class="form__note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой обработки данных</a>.</p>
+        <label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;margin:4px 0 0;text-align:left"><input type="checkbox" name="consent" required style="width:auto;margin:3px 0 0;flex:none"><span style="font-weight:400">Я даю <a href="consent.html" target="_blank" style="text-decoration:underline">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="privacy.html" target="_blank" style="text-decoration:underline">политикой</a>.</span></label>
       </form>
     </div>
   </section>
@@ -505,7 +505,7 @@
     <div class="footer__col">
       <h4>Информация</h4>
       <a href="podarok.html">Подарок «Шепотки»</a>
-      <a href="privacy.html">Политика обработки данных</a>
+      <a href="privacy.html">Политика обработки данных</a> · <a href="consent.html">Согласие на обработку данных</a>
     </div>
   </div>
   <div class="container footer__bottom">
@@ -519,5 +519,6 @@
 
 <script src="script.js"></script>
 <script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"yablochkina-magic",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem("ck"))return}catch(e){}var d=document.createElement("div");d.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;max-width:520px;margin:0 auto;z-index:999;background:#fff;color:#2b2431;border:1px solid #ddd;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.15);padding:12px 14px;font-size:13px;line-height:1.45;display:flex;gap:10px;align-items:center";d.innerHTML='<span style="flex:1">Сайт использует только технические данные о посещении. Подробнее в <a href="privacy.html" style="text-decoration:underline">политике</a>.</span><button type="button" style="border:0;border-radius:8px;padding:8px 14px;background:#2b2431;color:#fff;cursor:pointer">Понятно</button>';d.querySelector("button").onclick=function(){d.remove();try{localStorage.setItem("ck","1")}catch(e){}};document.body.appendChild(d)})();</script>
 </body>
 </html>
