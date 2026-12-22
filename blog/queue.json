@@ -1,13 +1,8 @@
 {
   "site": "https://iskra-rv.ru",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "svechi-na-zakaz-i-braslety",
-      "title": "Свеча на заказ и браслет из камней: как заказать и сколько стоит",
-      "date": "2026-12-22"
-    },
     {
       "slug": "uslugi-i-ceny-s-chego-nachat",
       "title": "Услуги и цены: с чего начать, если вы обращаетесь впервые",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "svechi-na-zakaz-i-braslety",
+      "title": "Свеча на заказ и браслет из камней: как заказать и сколько стоит",
+      "url": "https://iskra-rv.ru/blog/svechi-na-zakaz-i-braslety/",
+      "date": "2026-12-22"
+    },
     {
       "slug": "kursy-cyganskaya-sobornaya-pogostnaya-magiya",
       "title": "Новые курсы: цыганская магия, соборное колдовство, погостное ремесло и другие",
