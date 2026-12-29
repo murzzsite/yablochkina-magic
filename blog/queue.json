@@ -1,15 +1,15 @@
 {
   "site": "https://iskra-rv.ru",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "uslugi-i-ceny-s-chego-nachat",
       "title": "Услуги и цены: с чего начать, если вы обращаетесь впервые",
+      "url": "https://iskra-rv.ru/blog/uslugi-i-ceny-s-chego-nachat/",
       "date": "2026-12-29"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "svechi-na-zakaz-i-braslety",
       "title": "Свеча на заказ и браслет из камней: как заказать и сколько стоит",
